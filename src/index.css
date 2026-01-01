@@ -1,0 +1,43 @@
+/* ================================
+   GLOBAL BASE RESET (CLEAN)
+================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  background: #ffffff;   /* ✅ FORCE WHITE */
+  color: #1a1a1a;
+  overflow-x: hidden;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+/* LINKS */
+a {
+  font-weight: 500;
+  color: #6b5cff;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #535bf2;
+}
+
+/* BUTTON BASE (let components style buttons) */
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}

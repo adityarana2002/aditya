@@ -1,0 +1,250 @@
+/* ================================
+   GLOBAL RESET
+================================ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ================================
+   PAGE WRAPPER
+================================ */
+.home-wrapper {
+  width: 100%;
+  overflow-x: hidden;
+  color: #1a1a1a;
+  padding: clamp(60px, 8vw, 120px) 16px;
+  background:
+    radial-gradient(circle at top left, #f3e7ff, transparent 40%),
+    radial-gradient(circle at bottom right, #e0f7ff, transparent 40%),
+    #ffffff;
+}
+
+/* ================================
+   HERO SECTION
+================================ */
+.hero-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(30px, 6vw, 60px);
+  align-items: center;
+}
+
+/* HERO CONTENT */
+.badge {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.05);
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 {
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.hero-content h1 span {
+  background: linear-gradient(90deg, #7b5cff, #ff6fd8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-content h2 {
+  margin: 14px 0 22px;
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  color: #555;
+}
+
+.hero-content p {
+  max-width: 520px;
+  font-size: clamp(0.95rem, 2.2vw, 1rem);
+  line-height: 1.8;
+  color: #444;
+}
+
+/* ACTIONS */
+.hero-actions {
+  margin-top: 30px;
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 26px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn.primary {
+  background: linear-gradient(90deg, #7b5cff, #ff6fd8);
+  color: white;
+}
+
+.btn.outline {
+  background: transparent;
+  border: 1px solid #7b5cff;
+  color: #7b5cff;
+}
+
+.btn.large {
+  padding: 16px 42px;
+}
+
+/* SOCIALS */
+.socials {
+  margin-top: 25px;
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.socials a {
+  font-weight: 600;
+  color: #7b5cff;
+  text-decoration: none;
+}
+
+/* ================================
+   IMAGE + 3D TILT (PURE WHITE – NO BORDER)
+================================ */
+.hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ffffff;
+}
+
+.image-tilt {
+  perspective: 1200px;
+  transition: transform 0.15s ease-out;
+  will-change: transform;
+}
+
+/* ✅ NO BORDER, NO GRADIENT */
+.image-frame {
+  width: min(80vw, 360px);
+  height: min(80vw, 360px);
+  border-radius: 30px;
+  overflow: hidden;
+
+  background: #ffffff;        /* PURE WHITE */
+  padding: 0;                 /* 🔥 REMOVE BORDER */
+
+  box-shadow:
+    0 25px 45px rgba(0, 0, 0, 0.15);
+
+  transform-style: preserve-3d;
+}
+
+.image-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  background: #ffffff;
+}
+
+/* ================================
+   TECH STACK
+================================ */
+.stack {
+  max-width: 1000px;
+  margin: clamp(100px, 14vw, 160px) auto 0;
+  text-align: center;
+}
+
+.stack-list {
+  margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(10px, 3vw, 14px);
+}
+
+.stack-list span {
+  padding: 10px 20px;
+  border-radius: 22px;
+  background: rgba(0, 0, 0, 0.05);
+  font-size: clamp(0.8rem, 2.5vw, 0.9rem);
+  font-weight: 600;
+}
+
+/* ================================
+   SERVICES
+================================ */
+.services {
+  max-width: 1200px;
+  margin: clamp(120px, 16vw, 160px) auto 0;
+  text-align: center;
+}
+
+.service-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+}
+
+.service-card {
+  padding: clamp(24px, 4vw, 36px);
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* ================================
+   BRANDING
+================================ */
+.branding {
+  max-width: 800px;
+  margin: clamp(120px, 16vw, 160px) auto 0;
+  text-align: center;
+}
+
+.branding p {
+  margin-top: 20px;
+  line-height: 1.8;
+  color: #444;
+}
+
+/* ================================
+   CTA
+================================ */
+.cta {
+  margin-top: clamp(140px, 18vw, 180px);
+  text-align: center;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+@media (max-width: 900px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-actions,
+  .socials {
+    justify-content: center;
+  }
+}
+
+/* Disable tilt on mobile */
+@media (max-width: 900px) {
+  .image-tilt {
+    transform: none !important;
+  }
+}
